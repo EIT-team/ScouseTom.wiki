@@ -1,11 +1,14 @@
 Useful EAGLECAD things
 
+codes are types in the command window below the first toolbar
+
 # Making Bill of Materials
 Example excel spreadsheet is in \doc\PCB, free components from PCB train also there.
 Use `run bom` and choose Parts and CSV options. Then import the resultant .csv into excel by choosing "From Text" under "get external data" on the data tab. Use semicolon delimiter (even though it supposed to _comma_ separated). Then delete the parts you are not going to use/hand solder, and add the Farnell codes along with indications if it PCB TRAIN FREE STOCK.  Complete the "number of unique components" formula by ctr-shift+enter when editing formula.
 
 # Making Pick and Place Data
-..
+Example Excel spreadsheet in \doc\PCB.
+use `run mountsmd' which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM
 
 
 
@@ -18,3 +21,6 @@ I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/Spar
 * `run name` allows changing name of things even to names that exist. has to be used to rename polygons and vias
 * `rats ! GND` will _hide_ the airwires for GND
 * `rats GND` will show them again
+
+# Guides I used 
+Sparkfun ones [here](https://learn.sparkfun.com/tutorials/using-eagle-schematic) [here](https://learn.sparkfun.com/tutorials/using-eagle-board-layout#resources-and-going-further)  and [here](https://www.sparkfun.com/tutorials/109) 
