@@ -8,7 +8,7 @@ Use `run bom` and choose Parts and CSV options. Then import the resultant .csv i
 
 # Making Pick and Place Data
 Example Excel spreadsheet in \doc\PCB.
-use `run mountsmd' which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM
+use `run mountsmd' which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM and delete parts you gonna hand solder
 
 
 
