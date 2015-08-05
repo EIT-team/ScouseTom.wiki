@@ -1,6 +1,6 @@
 Useful EAGLECAD things
 
-codes are types in the command window below the first toolbar
+Codes are typed in the command window below the first toolbar
 
 # Making Bill of Materials
 Example excel spreadsheet is in \doc\PCB, free components from PCB train also there.
@@ -13,7 +13,7 @@ use `run mountsmd' which generates ###.mnt and ##.mnb for the top and bottom lay
 
 
 # Making Gerber files
-I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. [here](http://www.gerber-viewer.com/)
+I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/)
 
 # Misc commmands
 * `run length` in board mode check length of all nets, and most importantly _show unrouted amount_
