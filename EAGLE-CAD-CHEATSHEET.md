@@ -4,11 +4,11 @@ Codes are typed in the command window below the first toolbar
 
 # Making Bill of Materials
 Example excel spreadsheet is in \doc\PCB, free components from PCB train also there.
-Use `run bom` and choose Parts and CSV options. Then import the resultant .csv into excel by choosing "From Text" under "get external data" on the data tab. Use semicolon delimiter (even though it supposed to _comma_ separated). Then delete the parts you are not going to use/hand solder, and add the Farnell codes along with indications if it PCB TRAIN FREE STOCK.  Complete the "number of unique components" formula by ctr-shift+enter when editing formula.
+From the SCHEMATIC type `run bom` and choose Parts and CSV options. Then import the resultant .csv into excel by choosing "From Text" under "get external data" on the data tab. Use semicolon delimiter (even though it supposed to _comma_ separated). Then delete the parts you are not going to use/hand solder, and add the Farnell codes along with indications if it PCB TRAIN FREE STOCK.  Complete the "number of unique components" formula by ctr-shift+enter when editing formula.
 
 # Making Pick and Place Data
 Example Excel spreadsheet in \doc\PCB.
-use `run mountsmd' which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM and delete parts you gonna hand solder
+On the Board View use `run mountsmd` which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM and delete parts you gonna hand solder
 
 
 
