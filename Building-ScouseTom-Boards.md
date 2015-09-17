@@ -13,3 +13,6 @@ Position of CS Dsub is above DC Socket on the Arduino Due, but there isnt enough
 
 ### Trigger Cable for Biosemi
 Output from board is 9 pin suitable for actichamp, but Biosemi is 37 pin. I made an adaptor cable by cutting a serial cable off at one end, and soldering the wires to a solder back 37 pin connector (like Farnell No 1084675) and putting into a housing. The page [here](http://pinouts.ru/SerialPortsCables/Nullmodem9to9_pinout.shtml#) was useful in checking the colours of the wires inside the cable. Pins 1 - 8 Connect to 1-8 of the 37 Dsub, but pin 9 (GND) connects to pin 37.
+
+# SwitchBoard
+
