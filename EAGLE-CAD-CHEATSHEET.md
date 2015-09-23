@@ -15,12 +15,19 @@ On the Board View use `run mountsmd` which generates ###.mnt and ##.mnb for the 
 # Making Gerber files
 I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/)
 
+# Making custom library parts
+Good general guide: http://www.instructables.com/id/How-to-make-a-custom-library-part-in-Eagle-CAD-too/?ALLSTEPS
+related - how to give multiple pins the same name: http://dangerousprototypes.com/2012/05/30/how-to-create-eagle-parts-with-pins-that-have-the-same-name/
+
 # Misc commmands
 * `run length` in board mode check length of all nets, and most importantly _show unrouted amount_
 * `run renumber-sheet` in schematic - renumber all parts from x/y coords
 * `run name` allows changing name of things even to names that exist. has to be used to rename polygons and vias
 * `rats ! GND` will _hide_ the airwires for GND
 * `rats GND` will show them again
+* 'display none unrouted' will turn off all display layers, except for airwires. Useful for finding unrouted connections.
+* 'display last' returns the display to previous settings.
 
 # Guides I used 
 Sparkfun ones [here](https://learn.sparkfun.com/tutorials/using-eagle-schematic) [here](https://learn.sparkfun.com/tutorials/using-eagle-board-layout#resources-and-going-further)  and [here](https://www.sparkfun.com/tutorials/109) 
+
