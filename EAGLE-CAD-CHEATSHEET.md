@@ -15,6 +15,8 @@ On the Board View use `run mountsmd` which generates ###.mnt and ##.mnb for the 
 # Making Gerber files
 I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/)
 
+3D Gerber viewer [here] (http://mayhewlabs.com/3dpcb)
+
 # Making custom library parts
 Good general guide: http://www.instructables.com/id/How-to-make-a-custom-library-part-in-Eagle-CAD-too/?ALLSTEPS
 
