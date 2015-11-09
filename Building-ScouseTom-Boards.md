@@ -15,4 +15,11 @@ Position of CS Dsub is above DC Socket on the Arduino Due, but there isnt enough
 Output from board is 9 pin suitable for actichamp, but Biosemi is 37 pin. I made an adaptor cable by cutting a serial cable off at one end, and soldering the wires to a solder back 37 pin connector (like Farnell No 1084675) and putting into a housing. The page [here](http://pinouts.ru/SerialPortsCables/Nullmodem9to9_pinout.shtml#) was useful in checking the colours of the wires inside the cable. Pins 1 - 8 Connect to 1-8 of the 37 Dsub, but pin 9 (GND) connects to pin 37.
 
 # SwitchBoard
-
+Components for hand soldering:
+* Switch for the board is SPST Farnell 678132
+* Battery Connector for board - SMT one is farnell 9492615, and the battery side is 2mm is farnell: 3616186. This is the same as the adafruit charger PowerBoost500, which I thought was a standard, but you will have to make the plugs with 2mm
+* Daisy Chain out is :  1 **MALE** DSUB 9 Plugs - Farnell part number: 1084697
+* Left hand side - Ard in and Daisy Chain in: 2 **FEMALE** DSUB 9 receptacle - Farnell number...
+* Bottom EEG 37 Dusb - Male
+* Top EIT 37 Dsub - Female
+* Micro Usb - I hand soldered the 1st and 5th pin only (so it only charges) Farnell 2293836
