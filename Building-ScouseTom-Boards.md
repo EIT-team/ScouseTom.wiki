@@ -22,4 +22,4 @@ Components for hand soldering:
 * Left hand side - Ard in and Daisy Chain in: 2 **FEMALE** DSUB 9 receptacle - Farnell number...
 * Bottom EEG 37 Dusb - Male FN 2401239
 * Top EIT 37 Dsub - Female
-* ~Micro Usb - I hand soldered the 1st and 5th pin only (so it only charges) Farnell 2293836.~
+*  ~~Micro Usb - I hand soldered the 1st and 5th pin only (so it only charges) Farnell 2293836~~
