@@ -19,7 +19,7 @@ Components for hand soldering:
 * Switch for the board is SPST Farnell 678132
 * Battery Connector for board - SMT one is farnell 9492615, and the battery side is 2mm is farnell: 3616186. This is the same as the adafruit charger PowerBoost500, which I thought was a standard, but you will have to make the plugs with 2mm
 * Daisy Chain out is :  1 **MALE** DSUB 9 Plugs - Farnell part number: 1084697
-* Left hand side - Ard in and Daisy Chain in: 2 **FEMALE** DSUB 9 receptacle - Farnell number...
+* Left hand side - Ard in and Daisy Chain in: 2 **FEMALE** DSUB 9 receptacle - Farnell number 8391289
 * Bottom EEG 37 Dusb - Male FN 2401239
-* Top EIT 37 Dsub - Female
+* Top EIT 37 Dsub - Female FN 8391394 
 *  ~~Micro Usb - I hand soldered the 1st and 5th pin only (so it only charges) Farnell 2293836~~
