@@ -11,11 +11,11 @@ Example Excel spreadsheet in \doc\PCB.
 On the Board View use `run mountsmd` which generates ###.mnt and ##.mnb for the top and bottom layers respectively. Then import into excel as "space delimited" data, make sure "treat consecutive delimiters as one".  Copy part numbers from BOM and delete parts you gonna hand solder
 
 
-
 # Making Gerber files
-I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/)
+I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/).
 
-3D Gerber viewer [here] (http://mayhewlabs.com/3dpcb)
+### 3D Gerber viewer [here] (http://mayhewlabs.com/3dpcb)
+### Gerber Layer explanation [here](http://www.lucidarme.me/?p=2363)
 
 # Making custom library parts
 Good general guide: http://www.instructables.com/id/How-to-make-a-custom-library-part-in-Eagle-CAD-too/?ALLSTEPS
