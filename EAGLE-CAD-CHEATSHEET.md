@@ -14,7 +14,7 @@ On the Board View use `run mountsmd` which generates ###.mnt and ##.mnb for the 
 # Making Gerber files
 I used the sfe-gerb274.cam file from [sparkfun](https://github.com/sparkfun/SparkFun_Eagle_Settings). but I added the layers tName and bName to the silkscreens. You can check the gerbers make sense [here](http://www.gerber-viewer.com/).
 
-### 3D Gerber viewer [here] (http://mayhewlabs.com/3dpcb)
+### 3D Gerber viewer [here] (http://mayhewlabs.com/3dpcb) or offline one [here](https://www.zofzpcb.com/)
 ### Gerber Layer explanation [here](http://www.lucidarme.me/?p=2363)
 
 # Making custom library parts
