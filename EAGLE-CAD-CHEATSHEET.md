@@ -30,6 +30,12 @@ related - how to give multiple pins the same name: http://dangerousprototypes.co
 * `rats GND` will show them again
 * `display none unrouted` will turn off all display layers, except for airwires. Useful for finding unrouted connections.
 * `display last` returns the display to previous settings.
+* change group package:
+``` 
+- Select all the components on the schematic
+- type in "CHANGE PACKAGE '####'" into the command line.
+- right click on the group somewhere and select "CHANGE GROUP" 
+```
 
 # Guides I used 
 Sparkfun ones [here](https://learn.sparkfun.com/tutorials/using-eagle-schematic) [here](https://learn.sparkfun.com/tutorials/using-eagle-board-layout#resources-and-going-further)  and [here](https://www.sparkfun.com/tutorials/109) 
