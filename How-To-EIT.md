@@ -52,7 +52,6 @@ Set up the components following this schematic:
 ### Matlab Set-up
 
 1. Run 
-
     [ Ard ] = ScouseTom_Init( ArdComPortStr ).  
 
 Change the ArdComPortStr with the comport the Arduino is connected to. 
@@ -60,18 +59,34 @@ Change the ArdComPortStr with the comport the Arduino is connected to.
 For example:
 
     [ Ard ] = ScouseTom_Init( ‘COM4’ )
-	You can find the com port in the device manager
-Pictures how to find comport
 
-2.	Run [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
-Step 3
-Data acquisition
-Biosemi
+You can find the com port in the device manager
+
+_Further info about how to find the COM port will be added later_
+
+2. Run
+
+    [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
+
+## Step 3
+
+### Data acquisition
+
+**Biosemi**
+
 -	Select A32 channels
 -	Deselect checkboxes and filters
--	Start new file, you will need to name the file and select a folder to save it to, remember the folder because you will need it later
-Matlab
--	Run [ Ard,ExpSetup ] = ScouseTom_Start( Ard,ExpSetup) (note that you don’t need the NoPrompt argument thus you can delete it)
+-	Start new file, name it and select a folder to save it, remember the folder because you will need it later
+
+**Matlab**
+
+-	Run    
+
+    [ Ard,ExpSetup ] = ScouseTom_Start( Ard,ExpSetup)   
+
+
+(note that you don’t need the NoPrompt argument found in the scrip file, thus you can delete it)
+
 -	A prompt will appear select the yes option
 -	Select the file you created with Biosemi
 -	Another prompt will appear, don’t press anything go back to biosemi and click the Pause button witch will start the recording
