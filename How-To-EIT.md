@@ -64,9 +64,10 @@ You can find the com port in the device manager
 
 _Further info about how to find the COM port will be added later_
 
-2. Run
+2. Run  
 
     [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
+
 
 ## Step 3
 
@@ -74,43 +75,56 @@ _Further info about how to find the COM port will be added later_
 
 **Biosemi**
 
--	Select A32 channels
--	Deselect checkboxes and filters
--	Start new file, name it and select a folder to save it, remember the folder because you will need it later
+1. Select A32 channels
+2. Deselect checkboxes and filters on the left hand side
+3. Start new file, name it and select a folder to save it, remember the folder because you will need it later
 
 **Matlab**
 
--	Run    
+4. Run    
 
-    [ Ard,ExpSetup ] = ScouseTom_Start( Ard,ExpSetup)   
+     [ Ard,ExpSetup ] = ScouseTom_Start( Ard,ExpSetup)   
 
 
 (note that you don’t need the NoPrompt argument found in the scrip file, thus you can delete it)
 
--	A prompt will appear select the yes option
--	Select the file you created with Biosemi
--	Another prompt will appear, don’t press anything go back to biosemi and click the Pause button witch will start the recording
--	Now go back to matlab, press ok to start the injection
--	After the injection finishes press stop to stop the recording and then you can start the data acquisition process again.
+5. A prompt will appear select the **yes** option
+6. Select the file you created with Biosemi
+7. Another prompt will appear, **don’t press anything** go back to **Biosemi** and click the **Pause Save** button witch will start the recording
+8. Now go back to **Matlab** and press **ok** to start the injection
+9. After the injection finishes press **stop** on the top left hand corner to stop the recording.
 
+To record another file just repeat the steps from **step 3**.
 
-Step 4
-Data Processing
-Matlab
--	Run [ BVstruc ] = ScouseTom_LoadBV( );
-•	Replace the varargin argument with empty brackets
--	Select one of the data files you recorded, you will have the same procedure with all of the data files you have recorded  
--	 The function will create a data file that will look like this Filename-BV.mat, we will use this files in the reconstruction phase
--	Make a new folder here Neonate2016\SerialInj\Recon ex Yourname_Recon
--	Find the recon_Hadi_Sim.m file in the Neonate2016 repository …Neonate2016\SerialInj\Recon\Hadi , rename the file and copy it to the folder you have just created.
--	Open the scrip file
--	On line 32 replace the string with the location of the baseline file
--	On line 33 replace the string with the location of the perturbation file
--	On line 136 replace the string with the name of the perturbation file
--	This scrip will create a .vtk file wich we will use in the Paraview program in order to visualise the data.
-Paraview
--	On the top left press the open button and select the .vtk file you have just created and click apply
--	In order to visualise the data better, multiply the value in the min box and insert it in to the max box
-•	Optional:
--	You can adjust the opacity with this slider
--	You can change DATA to SOLIDCOLOR
+## Step 4
+
+### Data Processing
+
+**Matlab**
+
+1. Run 
+
+    [ BVstruc ] = ScouseTom_LoadBV( );
+
+2. Select one of the data files you recorded, you will have the same procedure with all of the data files you have recorded  
+3. The function will create a data file that will look like this _Filename-BV.mat_, we will use this files in the reconstruction phase
+4. Make a new folder here ...\Neonate2016\SerialInj\Recon _ex: Yourname_Recon_
+5. Find the recon_Hadi_Sim.m file in the Neonate2016 repository ...\Neonate2016\SerialInj\Recon\Hadi , rename the file and copy it to the folder you have just created.
+6. Open the scrip file
+7. On line 32 replace the string with the location of the baseline file
+8. On line 33 replace the string with the location of the perturbation file
+9. On line 136 replace the string with the name of the perturbation file
+10. This scrip will create a .vtk file wich we will use in the Paraview program in order to visualise the data.
+
+**Paraview**
+
+* On the top left press the open button and select the .vtk file you have just created and click apply
+
+* In order to visualize the data better, multiply the value in the min box and insert it in to the max box 
+
+**Optional:**
+
+* You can adjust the opacity with this _image here_ slider
+
+* You can change DATA to SOLIDCOLOR _image here_
+
