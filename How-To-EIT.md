@@ -68,7 +68,7 @@ _Further info about how to find the COM port will be added later_
 
 2. Run  
 
-    [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
+       [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
 
 
 ## Step 3
@@ -106,7 +106,7 @@ To record another file just repeat the steps from **step 3**.
 
 1. Run 
 
-    [ BVstruc ] = ScouseTom_LoadBV( );
+      [ BVstruc ] = ScouseTom_LoadBV( );
 
 2. Select one of the data files you recorded, you will have the same procedure with all of the data files you have recorded  
 3. The function will create a data file that will look like this _Filename-BV.mat_, we will use this files in the reconstruction phase
