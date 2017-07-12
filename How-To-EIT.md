@@ -52,14 +52,16 @@ Set up the components following this schematic:
 ### Matlab Set-up
 
 1. Run 
-    [ Ard ] = ScouseTom_Init( ArdComPortStr ).  
+
+        [ Ard ] = ScouseTom_Init( ArdComPortStr )  
 
 Change the ArdComPortStr with the comport the Arduino is connected to. 
 
 For example:
 
-    [ Ard ] = ScouseTom_Init( ‘COM4’ )
+     [ Ard ] = ScouseTom_Init( ‘COM4’ )
 
+  
 You can find the com port in the device manager
 
 _Further info about how to find the COM port will be added later_
