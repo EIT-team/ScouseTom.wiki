@@ -1,4 +1,4 @@
-# How to use EIT to acquire images with EIT
+# How to use EIT to acquire images
 
 ## Prerequisites :
 First of all you will need the following repositories cloned to your computer from github (this will take a while). If you haven’t set up github yet you can follow the tutorial [here](https://github.com/EIT-team/template_project/wiki/Version-Control---Windows-Configuration).  
