@@ -62,13 +62,20 @@ For example:
      [ Ard ] = ScouseTom_Init( ‘COM4’ )
 
   
-You can find the com port in the device manager
+To find the comport search for device manager as shown here
 
-_Further info about how to find the COM port will be added later_
+![](https://github.com/Marsalis00123/Planets/blob/master/ComPort_1.jpg)
+
+Note the name of the comport is shown in brackets
+
+![](https://github.com/Marsalis00123/Planets/blob/master/ComPort_2.jpg)
 
 2. Run  
 
        [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
+
+The current source (Keithely) should display > Settings chk OK
+
 
 
 ## Step 3
@@ -79,6 +86,9 @@ _Further info about how to find the COM port will be added later_
 
 1. Select A32 channels
 2. Deselect checkboxes and filters on the left hand side
+
+![](https://github.com/Marsalis00123/Planets/blob/master/Biosemi_Checkboxes.gif)
+
 3. Start new file, name it and select a folder to save it, remember the folder because you will need it later
 
 **Matlab**
