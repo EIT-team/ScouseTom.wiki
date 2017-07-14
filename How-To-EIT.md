@@ -45,7 +45,7 @@ To install Paraview software just go to [this link](https://www.paraview.org/dow
 * 	Tank
 Set up the components following this schematic:
 
-![](https://github.com/Marsalis00123/Planets/blob/master/Schematic.jpg)
+![](https://github.com/Marsalis00123/Planets/blob/master/Schematic_V2.jpg)
 
 ## Step 2
 
@@ -70,7 +70,9 @@ Note the name of the comport is shown in brackets
 
 ![](https://github.com/Marsalis00123/Planets/blob/master/ComPort_2.jpg)
 
-2. Run  
+2. Load Testing_log.mat which can be found in this folder ...\ScouseTom\src\matlab
+
+Then Run  
 
        [ Ard,ExpSetup,OKFLAG ] = ScouseTom_SendSettings( Ard,ExpSetup)
 
@@ -98,7 +100,13 @@ The current source (Keithely) should display > Settings chk OK
      [ Ard,ExpSetup ] = ScouseTom_Start( Ard,ExpSetup)   
 
 
-(note that you don’t need the NoPrompt argument found in the scrip file, thus you can delete it)
+* note that you don’t need the NoPrompt argument found in the scrip file, thus you can delete it
+
+* You can change the settings sent to the current source by double clicking the variable ExpSetup found in the workspace. For example the default setting for Repeats is set to 1500 you can change it to 10 (for a shorter data acquisition time) by double clicking it, change the number to 10 and then close the window. 
+
+
+* Note that if you already sent the settings to the current source you will have to send them again.
+
 
 5. A prompt will appear select the **yes** option
 6. Select the file you created with Biosemi
@@ -123,10 +131,15 @@ To record another file just repeat the steps from **step 3**.
 4. Make a new folder here ...\Neonate2016\SerialInj\Recon _ex: Yourname_Recon_
 5. Find the recon_Hadi_Sim.m file in the Neonate2016 repository ...\Neonate2016\SerialInj\Recon\Hadi , rename the file and copy it to the folder you have just created.
 6. Open the scrip file
-7. On line 32 replace the string with the location of the baseline file
-8. On line 33 replace the string with the location of the perturbation file
-9. On line 136 replace the string with the name of the perturbation file
-10. This scrip will create a .vtk file wich we will use in the Paraview program in order to visualise the data.
+7. On line 4 write between brackets and commas ['...'] the directory where the Jacobian is located. 
+
+* If you need more information about the Jacobian please ask someone from the lab
+
+8. On line 7 replace the string with the name of the file that contains the Jacobian
+9. On line 32 replace the string with the location of the baseline file
+10. On line 33 replace the string with the location of the perturbation file
+11. On line 136 replace the string with the name of the perturbation file
+12. This scrip will create a .vtk file wich we will use in the Paraview program in order to visualise the data.
 
 **Paraview**
 
