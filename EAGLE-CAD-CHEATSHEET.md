@@ -30,6 +30,7 @@ related - how to give multiple pins the same name: http://dangerousprototypes.co
 * `rats GND` will show them again
 * `display none unrouted` will turn off all display layers, except for airwires. Useful for finding unrouted connections.
 * `display last` returns the display to previous settings.
+* `RATSNEST; RIPUP @;` rips up only polygons
 * change group package:
 ``` 
 - Select all the components on the schematic
