@@ -21,5 +21,5 @@ Components for hand soldering:
 * Daisy Chain out is :  1 **MALE** DSUB 9 Plugs - Farnell part number: 1084697
 * Left hand side - Ard in and Daisy Chain in: 2 **FEMALE** DSUB 9 receptacle - Farnell number 8391289
 * Bottom EEG 37 Dusb - Male FN 2401239
-* Top EIT 37 Dsub - Female FN 8391394 
+* Top EIT 37 Dsub - Female FN 8391394 or 1848375
 *  ~~Micro Usb - I hand soldered the 1st and 5th pin only (so it only charges) Farnell 2293836~~
